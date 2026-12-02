@@ -1,14 +1,7 @@
-# VSM – Vehicle Service Management (Web UI)
+# VSM – Vehicle Service Management (Desktop Web)
 
-A dependency-free, mobile-first web recreation of the VSM app UI: Home, My Vehicles, Register / View Vehicle, Book Appointment (service → date & time → confirm dialog), Service Status, Service Details and Notifications.
+Laptop/desktop layout with a sidebar. No sample data: users add their own vehicles, bookings and profile name. Data is saved in the browser (`localStorage`).
 
-## Run
-Open `index.html` in a browser, or serve the folder: `npx serve .` / `python -m http.server`.
+Run: open `index.html`, or `python -m http.server`.
 
-## Structure
-- `index.html` – shell
-- `css/styles.css` – design tokens and components
-- `js/data.js` – sample data (editable)
-- `js/app.js` – hash router and views (`#home`, `#vehicles`, `#register`, `#vehicle/1`, `#book`, `#slot`, `#status`, `#service/11`, `#notifications`)
-
-State is in memory only; refresh resets it.
+Files: `index.html`, `styles.css`, `app.js` (all in the repo root, ready for GitHub Pages).
